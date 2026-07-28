@@ -1,0 +1,14 @@
+{
+  "name": "servidor-vs-contenedor",
+  "version": "1.0.0",
+  "description": "Actividad Clase 3 (GSW): Servidor estático vs. Contenedor dinámico",
+  "scripts": {
+    "estatico": "ts-node servidor-estatico.ts",
+    "dinamico": "ts-node contenedor-dinamico.ts"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4",
+    "@types/node": "^20.14.10"
+  }
+}
